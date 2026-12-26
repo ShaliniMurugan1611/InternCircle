@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QuickThink — Interactive Quiz</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header><a class="logo" href="#">✳ QuickThink</a><span class="tag">KNOWLEDGE CHECK</span></header>
+    <section class="hero">
+      <p class="kicker">A LITTLE DAILY BRAIN BOOST</p>
+      <h1>Ready to test<br><span>what you know?</span></h1>
+      <p class="lead">Five quick questions. One fresh perspective.</p>
+    </section>
+    <section class="quiz-card" aria-live="polite">
+      <div id="quiz-screen">
+        <div class="progress-meta"><span id="question-count">QUESTION 1 OF 5</span><span id="score-label">SCORE 0</span></div>
+        <div class="progress"><span id="progress-bar"></span></div>
+        <h2 id="question">Loading question…</h2>
+        <div id="answers" class="answers"></div>
+        <p id="feedback" class="feedback" role="status"></p>
+        <button id="next-button" class="primary" disabled>Next question →</button>
+      </div>
+      <div id="result-screen" class="result hidden">
+        <div class="trophy">🏆</div><p class="kicker">QUIZ COMPLETE</p>
+        <h2 id="result-title">Nicely done!</h2>
+        <p class="result-score">You scored <strong id="final-score">0/5</strong></p>
+        <p id="result-copy"></p>
+        <button id="restart-button" class="primary">Try again ↻</button>
+      </div>
+    </section>
+    <footer>Curiosity is a superpower. Keep learning ✦</footer>
+  </main>
+</body>
+</html>
